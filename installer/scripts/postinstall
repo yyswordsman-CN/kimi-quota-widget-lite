@@ -1,0 +1,40 @@
+#!/bin/zsh
+set -euo pipefail
+
+TARGET_VOLUME="${3:-/}"
+APP_PATH="$TARGET_VOLUME/Applications/Kimi Quota Lite.app"
+WIDGET_PATH="$APP_PATH/Contents/PlugIns/KimiHelperWidget.appex"
+EXECUTABLE="$APP_PATH/Contents/MacOS/KimiQuotaLite"
+
+CONSOLE_USER="$(/usr/bin/stat -f '%Su' /dev/console 2>/dev/null || true)"
+if [[ -z "$CONSOLE_USER" || "$CONSOLE_USER" == "root" || "$CONSOLE_USER" == "loginwindow" ]]; then
+  exit 0
+fi
+
+USER_ID="$(/usr/bin/id -u "$CONSOLE_USER")"
+USER_HOME="$(/usr/bin/dscl . -read "/Users/$CONSOLE_USER" NFSHomeDirectory 2>/dev/null | /usr/bin/awk '{print $2}')"
+LEGACY_APP="$USER_HOME/Applications/Kimi Quota Lite.app"
+
+/usr/bin/pkill -u "$USER_ID" -x KimiQuotaLite 2>/dev/null || true
+
+if [[ -d "$LEGACY_APP" ]]; then
+  LEGACY_WIDGET="$LEGACY_APP/Contents/PlugIns/KimiHelperWidget.appex"
+  if [[ -d "$LEGACY_WIDGET" ]]; then
+    /bin/launchctl asuser "$USER_ID" /usr/bin/sudo -u "$CONSOLE_USER" \
+      /usr/bin/pluginkit -r "$LEGACY_WIDGET" 2>/dev/null || true
+  fi
+  /bin/rm -rf "$LEGACY_APP"
+fi
+
+if [[ -d "$WIDGET_PATH" ]]; then
+  /bin/launchctl asuser "$USER_ID" /usr/bin/sudo -u "$CONSOLE_USER" \
+    /usr/bin/pluginkit -a "$WIDGET_PATH" 2>/dev/null || true
+fi
+
+/bin/launchctl asuser "$USER_ID" /usr/bin/sudo -u "$CONSOLE_USER" \
+  /usr/bin/open "$APP_PATH"
+/bin/sleep 1
+/bin/launchctl asuser "$USER_ID" /usr/bin/sudo -u "$CONSOLE_USER" \
+  "$EXECUTABLE" --reload-widgets 2>/dev/null || true
+
+exit 0

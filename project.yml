@@ -1,0 +1,62 @@
+name: KimiHelper
+options:
+  minimumXcodeGenVersion: 2.44.1
+  deploymentTarget:
+    macOS: "13.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: PCJ84YD7HQ
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    SWIFT_VERSION: "5.0"
+    ENABLE_HARDENED_RUNTIME: YES
+targets:
+  KimiHelper:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/AppDelegate.swift
+      - path: Sources/KimiUsageService.swift
+      - path: Sources/QuotaVisuals.swift
+      - path: Sources/WidgetSnapshot.swift
+      - path: Sources/main.swift
+      - path: Resources/AppIcon.icns
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.makerjackie.kimi-quota-lite
+        PRODUCT_NAME: KimiQuotaLite
+        INFOPLIST_FILE: Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: Resources/KimiHelper.entitlements
+        CODE_SIGN_STYLE: Manual
+        ENABLE_APP_SANDBOX: NO
+    dependencies:
+      - target: KimiHelperWidget
+        embed: true
+  KimiHelperWidget:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: WidgetExtension/KimiHelperWidget.swift
+      - path: Sources/WidgetSnapshot.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.makerjackie.kimi-quota-lite.widget
+        PRODUCT_NAME: KimiHelperWidget
+        INFOPLIST_FILE: WidgetExtension/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: WidgetExtension/KimiHelperWidget.entitlements
+        CODE_SIGN_STYLE: Manual
+        ENABLE_APP_SANDBOX: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+schemes:
+  KimiHelper:
+    build:
+      targets:
+        KimiHelper: all
+        KimiHelperWidget: all
+    run:
+      config: Debug
+    archive:
+      config: Release

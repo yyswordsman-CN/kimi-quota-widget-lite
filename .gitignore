@@ -1,0 +1,10 @@
+.build/
+dist/
+.DS_Store
+*.log
+*.pkg
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+.claude/

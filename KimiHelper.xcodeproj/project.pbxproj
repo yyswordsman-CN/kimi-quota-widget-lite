@@ -1,0 +1,468 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00356991D053680FF1FB8165 /* QuotaVisuals.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC42922FA56A72571A8C683 /* QuotaVisuals.swift */; };
+		07EA92C7959CEFE481EC6A8D /* KimiHelperWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3D76AEDE7D981A12C87DAB /* KimiHelperWidget.swift */; };
+		095E5B99FF34A983998EE084 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4380EE7652BB42882D43532 /* main.swift */; };
+		5CD7BC2E2F1072704ADDCBC3 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64CE5B0024811EF16F130432 /* WidgetSnapshot.swift */; };
+		7065F2E55767754D133DB043 /* KimiUsageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE6730A7FEF47EF04E1DCB90 /* KimiUsageService.swift */; };
+		7F0D8CEA6A3D9A8919656E8C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D203749AA0777B6ACC062F9 /* AppDelegate.swift */; };
+		B3ECFD014A3EE9E0558A60F9 /* KimiHelperWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 91C9DA71F5BE6DB3D3A023B7 /* KimiHelperWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BE4ED74A1F8C7EFE8212D97C /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64CE5B0024811EF16F130432 /* WidgetSnapshot.swift */; };
+		E7F2484BC7C8201191E30A13 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = DCD95715F03E7F8BCE7A036D /* AppIcon.icns */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9151330935ECCE9E178EC016 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7632AA7F612DC1F985C98FC7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 28F88EC697532B5CDB95EBB8;
+			remoteInfo = KimiHelperWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6D295B3060A1F826B0A07488 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B3ECFD014A3EE9E0558A60F9 /* KimiHelperWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1D203749AA0777B6ACC062F9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2C34A77A18C33BD749EE1BC4 /* KimiHelper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KimiHelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		64CE5B0024811EF16F130432 /* WidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshot.swift; sourceTree = "<group>"; };
+		7BC42922FA56A72571A8C683 /* QuotaVisuals.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuotaVisuals.swift; sourceTree = "<group>"; };
+		91C9DA71F5BE6DB3D3A023B7 /* KimiHelperWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = KimiHelperWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4380EE7652BB42882D43532 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		BE6730A7FEF47EF04E1DCB90 /* KimiUsageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KimiUsageService.swift; sourceTree = "<group>"; };
+		BF3D76AEDE7D981A12C87DAB /* KimiHelperWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KimiHelperWidget.swift; sourceTree = "<group>"; };
+		DCD95715F03E7F8BCE7A036D /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0E5FB6B66EB4CAD972DF704B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1D203749AA0777B6ACC062F9 /* AppDelegate.swift */,
+				BE6730A7FEF47EF04E1DCB90 /* KimiUsageService.swift */,
+				B4380EE7652BB42882D43532 /* main.swift */,
+				7BC42922FA56A72571A8C683 /* QuotaVisuals.swift */,
+				64CE5B0024811EF16F130432 /* WidgetSnapshot.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		20435871357D7CB9BE5D2891 /* WidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				BF3D76AEDE7D981A12C87DAB /* KimiHelperWidget.swift */,
+			);
+			path = WidgetExtension;
+			sourceTree = "<group>";
+		};
+		5BA726C7F308E2DAB7E75ADE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2C34A77A18C33BD749EE1BC4 /* KimiHelper.app */,
+				91C9DA71F5BE6DB3D3A023B7 /* KimiHelperWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A5708DB2D1191A7F952F13CF = {
+			isa = PBXGroup;
+			children = (
+				FD1DB2A55399FBE4B4A10851 /* Resources */,
+				0E5FB6B66EB4CAD972DF704B /* Sources */,
+				20435871357D7CB9BE5D2891 /* WidgetExtension */,
+				5BA726C7F308E2DAB7E75ADE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FD1DB2A55399FBE4B4A10851 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DCD95715F03E7F8BCE7A036D /* AppIcon.icns */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		28F88EC697532B5CDB95EBB8 /* KimiHelperWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DEE5D8C48983097EA4C3EB9 /* Build configuration list for PBXNativeTarget "KimiHelperWidget" */;
+			buildPhases = (
+				8370F7F7484F9816C9BBE4EF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KimiHelperWidget;
+			packageProductDependencies = (
+			);
+			productName = KimiHelperWidget;
+			productReference = 91C9DA71F5BE6DB3D3A023B7 /* KimiHelperWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		72E3AB64B3D83CC325AFC44D /* KimiHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA893AE5ABD32CBD1E962730 /* Build configuration list for PBXNativeTarget "KimiHelper" */;
+			buildPhases = (
+				680A6CE4F71856E2F6C3713B /* Sources */,
+				2DF0E784270376B53D59571D /* Resources */,
+				6D295B3060A1F826B0A07488 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A90A70329379DC133EDB2B9B /* PBXTargetDependency */,
+			);
+			name = KimiHelper;
+			packageProductDependencies = (
+			);
+			productName = KimiHelper;
+			productReference = 2C34A77A18C33BD749EE1BC4 /* KimiHelper.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7632AA7F612DC1F985C98FC7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					28F88EC697532B5CDB95EBB8 = {
+						DevelopmentTeam = PCJ84YD7HQ;
+						ProvisioningStyle = Manual;
+					};
+					72E3AB64B3D83CC325AFC44D = {
+						DevelopmentTeam = PCJ84YD7HQ;
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = D1A3A9F823D8FA55F9203FF7 /* Build configuration list for PBXProject "KimiHelper" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A5708DB2D1191A7F952F13CF;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				72E3AB64B3D83CC325AFC44D /* KimiHelper */,
+				28F88EC697532B5CDB95EBB8 /* KimiHelperWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2DF0E784270376B53D59571D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7F2484BC7C8201191E30A13 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		680A6CE4F71856E2F6C3713B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F0D8CEA6A3D9A8919656E8C /* AppDelegate.swift in Sources */,
+				7065F2E55767754D133DB043 /* KimiUsageService.swift in Sources */,
+				00356991D053680FF1FB8165 /* QuotaVisuals.swift in Sources */,
+				BE4ED74A1F8C7EFE8212D97C /* WidgetSnapshot.swift in Sources */,
+				095E5B99FF34A983998EE084 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8370F7F7484F9816C9BBE4EF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07EA92C7959CEFE481EC6A8D /* KimiHelperWidget.swift in Sources */,
+				5CD7BC2E2F1072704ADDCBC3 /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A90A70329379DC133EDB2B9B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 28F88EC697532B5CDB95EBB8 /* KimiHelperWidget */;
+			targetProxy = 9151330935ECCE9E178EC016 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		61128FCCCEDBE0BE1F90BB73 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = PCJ84YD7HQ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BB262CE7D1DE50288404970D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Resources/KimiHelper.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.makerjackie.kimi-quota-lite";
+				PRODUCT_NAME = KimiQuotaLite;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C12B4CF85BC4AB2DF6E01D46 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = WidgetExtension/KimiHelperWidget.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.makerjackie.kimi-quota-lite.widget";
+				PRODUCT_NAME = KimiHelperWidget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		C183A4AA9F83B687D293C481 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = WidgetExtension/KimiHelperWidget.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.makerjackie.kimi-quota-lite.widget";
+				PRODUCT_NAME = KimiHelperWidget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		DABE309ADBDE0F9DE88805C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Resources/KimiHelper.entitlements;
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.makerjackie.kimi-quota-lite";
+				PRODUCT_NAME = KimiQuotaLite;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		EF71C6B6C263278E4EECB2FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = PCJ84YD7HQ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DEE5D8C48983097EA4C3EB9 /* Build configuration list for PBXNativeTarget "KimiHelperWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C12B4CF85BC4AB2DF6E01D46 /* Debug */,
+				C183A4AA9F83B687D293C481 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D1A3A9F823D8FA55F9203FF7 /* Build configuration list for PBXProject "KimiHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF71C6B6C263278E4EECB2FF /* Debug */,
+				61128FCCCEDBE0BE1F90BB73 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FA893AE5ABD32CBD1E962730 /* Build configuration list for PBXNativeTarget "KimiHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB262CE7D1DE50288404970D /* Debug */,
+				DABE309ADBDE0F9DE88805C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7632AA7F612DC1F985C98FC7 /* Project object */;
+}
